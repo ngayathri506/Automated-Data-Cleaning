@@ -1,0 +1,9 @@
+metric,value
+Input rows,243.0
+Exact duplicates removed,3.0
+Rows excluded after deduplication (invalid key fields),11.0
+Output rows,229.0
+Total sales,1057350.0
+Average order value,4617.25
+Missing order dates after parsing,0.0
+Rows with invalid quantity or price after parsing,11.0
